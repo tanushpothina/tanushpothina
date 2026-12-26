@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @tanushpothina
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning engineering3rd year
+- 👀 I’m interested in Analysis
+- 🌱 I’m currently Working as an Operational analyst 
 - 💞️ I’m looking to collaborate with a software company or an organization
 - 📫 How to reach me by mymail
 
